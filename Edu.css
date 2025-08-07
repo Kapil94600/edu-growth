@@ -1,0 +1,586 @@
+.body {
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    height: 100%;
+    width: 100%;
+    background-color: white;
+}
+
+.full {
+    width: 90%;
+    height: 100%;
+    margin-left: 5%;
+    background-color: white;
+
+}
+
+.header {
+    display: flex;
+    width: 100%;
+    height: 130px;
+    display: flex;
+    gap: 50px;
+    position: fixed;
+    margin-top: -60px;
+    background-color: white;
+    margin-left: 30px;
+}
+
+.header img {
+    width: 170px;
+    height: 40px;
+    margin-top: 40px;
+
+}
+
+.header ul {
+    display: flex;
+    gap: 50px;
+    list-style-type: none;
+    margin-top: 50px;
+}
+
+.header button {
+    height: 45px;
+    width: 180px;
+    margin-top: 40px;
+    background-color: rgb(237, 153, 153);
+
+}
+
+.header i {
+    color: black;
+    margin-top: 50px;
+}
+
+.man {
+    width: 1270px;
+    height: 700px;
+    margin-top: 50px;
+    margin-left: 50px;
+
+}
+
+.man img {
+    width: 100%;
+    height: 700px;
+}
+
+.text {
+    display: flex;
+    height: 400px;
+    width: 100%;
+    gap: 10%;
+    color: rgb(56, 59, 61);
+}
+
+.text1 {
+    width: 45%;
+    height: 100%;
+    font-size: 40px;
+    font-weight: 800;
+    margin-left: 50px;
+    color: rgb(56, 59, 61);
+
+}
+
+.text2 {
+    width: 25%;
+    height: 100%;
+    font-size: 40px;
+    font-weight: 800;
+    color: rgb(56, 59, 61);
+}
+
+.p {
+    display: flex;
+    gap: 10px;
+    font-size: 17px;
+}
+
+.p i {
+    color: black;
+    margin-top: 20px;
+    margin-left: px;
+    font-size: 8px;
+    color: rgb(56, 59, 61);
+}
+
+.p-1 {
+    color: rgb(234, 9, 9);
+    font-size: 17px;
+}
+
+.h-1 {
+    font-size: 40px;
+    font-weight: 800;
+    color: rgb(56, 59, 61);
+}
+
+.pic-2 {
+    display: flex;
+
+
+}
+
+.pic {
+    width: 1270px;
+    height: 700px;
+    margin-left: 50px;
+}
+
+.pic-2 {
+    width: 1270px;
+    height: 700px;
+    margin-top: 50px;
+
+}
+
+.pic-2-1 {
+    width: 850px;
+    height: 500px;
+    background-image: url(https://edugrowth.org.au/wp-content/uploads/2022/02/Amplification_Image_06_Blue-mid-1.png);
+    display: flex;
+
+
+}
+
+.pic-2-1 img {
+    width: 500px;
+    height: 500px;
+    margin-left: 50px;
+    margin-top: 0px;
+
+}
+
+.pic-2-h {
+    width: 200px;
+    color: white;
+    margin-left: 30px;
+
+}
+
+.pic-2-2 {
+    width: 420px;
+    height: 500px;
+    background-image: url(https://edugrowth.org.au/wp-content/uploads/2023/05/Amplification_Image_08-scaled-1.jpg);
+    margin-left: 40px;
+    color: white;
+}
+
+.pic-2-p2 {
+    font-size: 43px;
+    margin-top: -5px;
+}
+
+.pic-2-p3 {
+    font-size: 19px;
+    margin-top: -30px;
+}
+
+.pic-2-p1 {
+    font-size: 13px;
+    margin-top: 80px;
+}
+
+.pic-2-p4 {
+    margin-top: -10px;
+    display: flex;
+    font-size: 19PX;
+    background-color: rgb(28, 28, 151);
+    height: 30PX;
+    width: 140PX;
+    align-items: center;
+    justify-content: center;
+}
+
+.icone {
+    display: flex;
+}
+
+.icone i {
+    margin-left: 20px;
+    margin-top: -15px;
+    font-weight: 300;
+    background-color: white;
+    color: rgb(108, 104, 99);
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-radius: 50px;
+
+}
+
+.pic-2-pp1 {
+    font-size: 13px;
+    margin-top: 80px;
+    margin-left: 40px;
+}
+
+.pic-2-pp2 {
+    font-size: 45px;
+    margin-top: 30px;
+  
+    margin-left: 40px;
+    margin-right: 30px;
+}
+
+.pic-2-pp3 {
+    font-size: 19px;
+    margin-top: -10px;
+    margin-left: 40px;
+    margin-right: 30px;
+}
+.icone-1 {
+    display: flex;
+}
+
+.icone-1 i {
+    margin-left: 20px;
+  margin-top: 25px;
+    font-weight: 300;
+    background-color: white;
+    color: rgb(108, 104, 99);
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-radius: 50px;
+
+}
+.pic-2-pp4 {
+   margin-left: 40px;
+   margin-top: 30px;
+    display: flex;
+    font-size: 19PX;
+    background-color: rgb(28, 28, 151);
+    height: 30PX;
+    width: 140PX;
+    align-items: center;
+    justify-content: center;
+}
+.img-2{
+    display: flex;
+    margin-left: 50px;
+    gap: 35px;
+}
+.text-f{
+    display: flex;
+    margin-left: 50px;
+    width: 100%;
+    height: 400px;
+    gap: 120px;
+}
+.f-1{
+    background-color:white;
+    width: 23%;
+    color:rgb(56, 59, 61);
+}
+.f-1-1{
+    font-size: 16px;
+    margin-top: 50px;
+}
+.f-1-1:hover{
+    color: rgb(229, 16, 90);
+}
+.f-1-2{
+    font-size: 40px;
+    margin-top: 0px;
+}
+.f-1-2:hover{
+    color:rgb(229, 16, 90);
+}
+.f-1-3{
+    font-size: 16px;
+    margin-top: -25px;
+}
+
+.f-2{
+     background-color:white;
+    width: 27%;
+    color:rgb(56, 59, 61);
+     
+}
+.f-3{
+     background-color:white;
+    width: 27%;
+    color:rgb(56, 59, 61);
+    margin-left: -40px;
+   
+}
+.icone-3 {
+    display: flex;
+}
+.f-1-4:hover{
+    color: rgb(229, 16, 90);
+}
+
+.icone-3 i {
+    margin-left: 20px;
+  margin-top: -5px;
+    font-weight: 300;
+    background-color: white;
+    color: rgb(108, 104, 99);
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-radius: 50px;
+
+}
+.icone-3 i:hover{
+    background-color: rgb(229, 16, 90);
+}
+.f-1-4{
+  
+   margin-top: 0px;
+    display: flex;
+    font-size: 19PX;
+    background-color: white;
+    height: 30PX;
+    width: 140PX;
+    align-items: center;
+    justify-content: center;
+    color: rgb(56, 59, 61);
+}
+.img-4{
+    width: 93%;
+    height: 700px;
+    margin-left: 50px;
+    background-image: url(https://cleancomedians.com/wp-content/uploads/2023/05/comic-skill-level-comic-act-travel-costs-night-funny-act-talk-comics-funny-nigh-cost-cost-cost-night-night-material-entertainers-week-ent.jpg)
+
+}
+.t-1{
+    background-color:rgb(15, 8, 21);
+    color: antiquewhite;
+    font-size: 40px;
+    height: 55px;
+    width: 380px;
+    font-weight: 800;
+    margin-left: 80px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.img-10{
+    width: 100px;
+    height: 300px;
+}
+.img-11{
+    width: 800px;
+    margin-top: -20px;
+    margin-left: 80px;
+}
+.t-2{
+    background-color: rgb(15, 8, 21);
+    color: antiquewhite;
+    font-size: 37px;
+    height: 155px;
+    width: 800px;
+    font-weight: 100;
+    display: inline;
+    align-items: center;
+    justify-content: center;
+   
+    
+}
+.img-4 button{
+    width: 150px;
+    height: 35px;
+    margin-left: 80px;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgb(229, 16, 90);
+    color: white;  
+}
+
+.img-4 button:hover{
+    color: rgb(229, 16, 90);
+    background-color: white;
+}
+.h-2{height: 10px;
+    width: 650px;
+    font-size: 30px;
+    font-weight: 700;
+    margin-left: 360px;
+    margin-right: 350px;
+    color: rgb(46, 45, 43);
+
+}
+.h-3{height: 300px;
+    width: 600px;
+    font-size: 20px;
+    font-weight: 500;
+    margin-left: 345px;
+    margin-right: 350px;
+    text-align: center;
+   margin-top: 80px;
+}
+.a{
+    display: flex;
+    width: 93%;
+    height: 600px;
+    margin-left: 50px;
+}
+.a-1{
+    width: 630px;
+    height: 600px;
+    margin-left: 60px;
+    color: rgb(108, 104, 99);
+   font-size: 19px;
+}
+.ap-1{
+    font-size: 23px;
+    color: rgb(229, 16, 90);
+}
+.a-2{
+    width: 400px;
+    height: 600px;
+    margin-left: 100px;
+    color: rgb(108, 104, 99);
+   font-size: 23px;
+}
+.icone-4{
+    display: flex;
+    color: rgb(14, 112, 165);
+    font-size: 18px;
+}
+.icone-4:hover{
+    color: rgb(229, 16, 90);
+}
+.h-4{
+    font-size: 35px;
+    font-weight: 700;
+    margin-left: 480px;
+    color: rgb(65, 63, 60);
+    
+
+}
+.h-5{
+    width: 400px;
+    text-align: center;
+    margin-left: 480px;
+    font-size: 18px;
+    color: rgb(65, 63, 60);
+}
+.logo{
+    display: flex;
+    gap: 140px;
+    margin-left: 180px;
+    margin-top: 80px;
+}
+.logo img{
+    width: 140px;
+    height: 55px;
+}
+.logo img:hover{
+     transform: scale(1.2);
+     background-color:rgb(238, 232, 232);
+}
+.img-5{
+    width: 90%;
+    height: 550px;
+    margin-left: 70px;
+    background-image: url(https://winningtech.com/wp-content/uploads/2018/09/corporate-group-discussing-it.jpg);
+    margin-top: 80px;
+    
+
+}
+.img-5 button{
+    width: 150px;
+    height: 35px;
+    margin-left: 80px;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    background-color: rgb(229, 16, 90);
+    color: white;  
+}
+
+.img-5 button:hover{
+    color: rgb(229, 16, 90);
+    background-color: white;
+}
+.tt-1{
+    background-color:rgb(15, 8, 21);
+    color: antiquewhite;
+    font-size: 40px;
+    height: 55px;
+    width: 380px;
+    font-weight: 800;
+    margin-left: 80px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.tt-2{
+    background-color: rgb(15, 8, 21);
+    color: antiquewhite;
+    font-size: 37px;
+    height: 155px;
+    width: 800px;
+    font-weight: 100;
+    display: inline;
+    align-items: center;
+    justify-content: center;
+   
+    
+}
+.img-13{
+    width: 100px;
+    height: 240px;
+}
+.b-1 {
+    width: 900px;
+    height: 400px;
+    background-image: url(https://edugrowth.org.au/wp-content/uploads/2022/02/Australian-EdTech-Directory-Crop-scaled-1.jpg);
+    display: flex;
+    margin-left: 80px;
+
+
+}
+.b-2 {
+    width: 420px;
+    height: 400px;
+    background-image: url(https://edugrowth.org.au/wp-content/uploads/2022/02/Amplification_Image_01-scaled.jpg);
+    margin-left: 40px;
+    color: white;
+}
+.b-1-h {
+    width: 800px;
+    color: white;
+    margin-left: 30px;
+
+}
+.b-1-2 {
+    font-size: 40px;
+    margin-top: -5px;
+}
+.b-1-3 {
+    font-size: 19px;
+    margin-top: 140px;
+    margin-right: 80px;
+}
+.b-1-1 {
+    font-size: 11px;
+    margin-top: 30px;
+}
+.b-1-4 {
+    margin-top: -10px;
+    display: flex;
+    font-size: 17PX;
+   
+    height: 30PX;
+    width: 140PX;
+    align-items: center;
+    justify-content: center;
+}
+
